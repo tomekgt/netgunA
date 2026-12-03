@@ -8424,6 +8424,78 @@
       "168291": {
         "title": "Mauser mod 1910/34",
         "first_seen": "2026-12-02"
+      },
+      "167839": {
+        "title": "CZ TS 2",
+        "first_seen": "2026-12-03"
+      },
+      "170146": {
+        "title": "Glock 43x",
+        "first_seen": "2026-12-03"
+      },
+      "170255": {
+        "title": "Pistolet Canik SFx Rival-S kal. 9X19 mm chrom",
+        "first_seen": "2026-12-03"
+      },
+      "165897": {
+        "title": "SMITH & WESSON 39 kaliber 9X19",
+        "first_seen": "2026-12-03"
+      },
+      "150580": {
+        "title": "CZ 75 B NA 45-LECIE 45TH ANNIVERSARY",
+        "first_seen": "2026-12-03"
+      },
+      "148438": {
+        "title": "Luger P08 kompletny zestaw oficerski 1938 r. pełna zgodność",
+        "first_seen": "2026-12-03"
+      },
+      "105499": {
+        "title": "Parabellum Luger P-08 DWM 1918-1920",
+        "first_seen": "2026-12-03"
+      },
+      "170216": {
+        "title": "Cz P09F Nocturne 9x19mm",
+        "first_seen": "2026-12-03"
+      },
+      "170214": {
+        "title": "Beretta 81; 7,65 browning / .32 acp; profesjonalnie odnowiona",
+        "first_seen": "2026-12-03"
+      },
+      "170173": {
+        "title": "pm63 rak",
+        "first_seen": "2026-12-03"
+      },
+      "170174": {
+        "title": "Sprzedam PPS wz. 43",
+        "first_seen": "2026-12-03"
+      },
+      "169489": {
+        "title": "Vis wz. 1935 P.35(p)",
+        "first_seen": "2026-12-03"
+      },
+      "169576": {
+        "title": "FN High Power 9x19 #2",
+        "first_seen": "2026-12-03"
+      },
+      "169604": {
+        "title": "FN High Power 9x19 #3",
+        "first_seen": "2026-12-03"
+      },
+      "170015": {
+        "title": "Pistolet Husqvarna Vapenfabriks M40, kal. 9x19mm Luger [C6165]",
+        "first_seen": "2026-12-03"
+      },
+      "169958": {
+        "title": "Pistolet DWM Luger Seria 1900, kal. 7.65x21mm Para [C6254]",
+        "first_seen": "2026-12-03"
+      },
+      "170104": {
+        "title": "WALTHER PPK 7,65 BROWNING DOSTAWA W CENIE!",
+        "first_seen": "2026-12-03"
+      },
+      "170172": {
+        "title": "Pistolet MAUSER 1914, kal. 7,65 Browning",
+        "first_seen": "2026-12-03"
       }
     },
     "szafy-sejfy": {
@@ -8950,180 +9022,18 @@
       "169885": {
         "title": "Kupię sejf szafę S1",
         "first_seen": "2026-12-01"
+      },
+      "170243": {
+        "title": "Szafa na broń S1 SIEGEN MAX KOMBI 18szt LEWA elektroniczny",
+        "first_seen": "2026-12-03"
+      },
+      "170141": {
+        "title": "Szafa s1",
+        "first_seen": "2026-12-03"
       }
     }
   },
   "history": [
-    {
-      "date": "2026-11-17",
-      "items": [
-        {
-          "id": "166403",
-          "title": "P-83  Wanad",
-          "url": "https://www.netgun.pl/pistolety/sprzedam/166403-p-83-wanad",
-          "kind": "sprzedam",
-          "price": "965 zł",
-          "price_value": 965,
-          "condition": "Używany",
-          "thumbnail": "https://www.netgun.pl/thumbnails/image/166/166403/1793134774_6ae110b6c4caexo_350x350.jpg",
-          "category": "pistolety"
-        },
-        {
-          "id": "168486",
-          "title": "CZ 100 stan bardzo dobry, mało używany",
-          "url": "https://www.netgun.pl/pistolety/sprzedam/168486-cz-100-stan-bardzo-dobry-malo-uzywany",
-          "kind": "sprzedam",
-          "price": "950 zł",
-          "price_value": 950,
-          "condition": "Używany",
-          "thumbnail": "https://www.netgun.pl/thumbnails/image/168/168486/1794942514_6afca63204075xo_350x350.jpg",
-          "category": "pistolety"
-        },
-        {
-          "id": "168488",
-          "title": "Cz c10 p   pistolet 9mm c 10 p",
-          "url": "https://www.netgun.pl/pistolety/sprzedam/168488-cz-c10-p-pistolet-9mm-c-10-p",
-          "kind": "sprzedam",
-          "price": "2000 zł",
-          "price_value": 2000,
-          "condition": "Używany",
-          "thumbnail": "https://www.netgun.pl/thumbnails/image/168/168488/1794944979_6afcafd3e0812xo_350x350.jpg",
-          "category": "pistolety"
-        },
-        {
-          "id": "168487",
-          "title": "Kupię  Walther P99",
-          "url": "https://www.netgun.pl/pistolety/kupie/168487-kupie-walther-p99",
-          "kind": "kupie",
-          "price": "1900 zł",
-          "price_value": 1900,
-          "condition": "Używany",
-          "thumbnail": "https://www.netgun.pl/thumbnails/image/168/168487/1794944104_6afcac689e89dxo_350x350.jpg",
-          "category": "pistolety"
-        },
-        {
-          "id": "168479",
-          "title": "SARSILMAZ K12 SPORT X",
-          "url": "https://www.netgun.pl/pistolety/sprzedam/168479-sarsilmaz-k12-sport-x",
-          "kind": "sprzedam",
-          "price": "3500 zł",
-          "price_value": 3500,
-          "condition": "Używany",
-          "thumbnail": "https://www.netgun.pl/thumbnails/image/168/168479/SARSILMAZK12SPORTXzkolimatoremxo_350x350.jpg",
-          "category": "pistolety"
-        },
-        {
-          "id": "168480",
-          "title": "Pistolet Heckler&Koch SFP9-SF",
-          "url": "https://www.netgun.pl/pistolety/sprzedam/168480-pistolet-hecklerkoch-sfp9-sf",
-          "kind": "sprzedam",
-          "price": "3300 zł",
-          "price_value": 3300,
-          "condition": "Używany",
-          "thumbnail": "https://www.netgun.pl/thumbnails/image/168/168480/1794939653_6afc9b05cb6efxo_350x350.jpg",
-          "category": "pistolety"
-        },
-        {
-          "id": "124999",
-          "title": "Kupie pistolet BUL SAS lub podobny",
-          "url": "https://www.netgun.pl/pistolety/kupie/124999-kupie-pistolet-bul-sas-lub-podobny",
-          "kind": "kupie",
-          "price": "7000 zł",
-          "price_value": 7000,
-          "condition": "Używany",
-          "thumbnail": "https://www.netgun.pl/images/announcement_thumb.png",
-          "category": "pistolety"
-        },
-        {
-          "id": "168463",
-          "title": "Norinco 1911 A2",
-          "url": "https://www.netgun.pl/pistolety/sprzedam/168463-norinco-1911-a2",
-          "kind": "sprzedam",
-          "price": "1999 zł",
-          "price_value": 1999,
-          "condition": "Używany",
-          "thumbnail": "https://www.netgun.pl/thumbnails/image/168/168463/1794936941_6afc906d71772xo_350x350.jpg",
-          "category": "pistolety"
-        },
-        {
-          "id": "168471",
-          "title": "Glock 34 gen 5",
-          "url": "https://www.netgun.pl/pistolety/sprzedam/168471-glock-34-gen-5",
-          "kind": "sprzedam",
-          "price": "2300 zł",
-          "price_value": 2300,
-          "condition": "Używany",
-          "thumbnail": "https://www.netgun.pl/thumbnails/image/168/168471/1794938651_6afc971b3d77cxo_350x350.jpg",
-          "category": "pistolety"
-        },
-        {
-          "id": "168443",
-          "title": "Pistolet sportowy WALTHER SSP, kal. .22lr",
-          "url": "https://www.netgun.pl/pistolety/sprzedam/168443-pistolet-sportowy-walther-ssp-kal-22lr",
-          "kind": "sprzedam",
-          "price": "9000 zł",
-          "price_value": 9000,
-          "condition": "Używany",
-          "thumbnail": "https://www.netgun.pl/thumbnails/image/168/168443/1794926664_6afc6848c14cdxo_350x350.jpg",
-          "category": "pistolety"
-        },
-        {
-          "id": "168432",
-          "title": "Glauberyt 84 full auto",
-          "url": "https://www.netgun.pl/pistolety/sprzedam/168432-glauberyt-84-full-auto",
-          "kind": "sprzedam",
-          "price": "4300 zł",
-          "price_value": 4300,
-          "condition": "Używany",
-          "thumbnail": "https://www.netgun.pl/thumbnails/image/168/168432/1794921103_6afc528f43079xo_350x350.jpg",
-          "category": "pistolety"
-        },
-        {
-          "id": "168434",
-          "title": "Sprzedam GLOCK 17  III Generacji",
-          "url": "https://www.netgun.pl/pistolety/sprzedam/168434-sprzedam-glock-17-iii-generacji",
-          "kind": "sprzedam",
-          "price": "2450 zł",
-          "price_value": 2450,
-          "condition": "Używany",
-          "thumbnail": "https://www.netgun.pl/thumbnails/image/168/168434/1794922105_6afc5679de064xo_350x350.jpg",
-          "category": "pistolety"
-        },
-        {
-          "id": "168435",
-          "title": "Walther PDP Full Size Polymer Match OR 5\"",
-          "url": "https://www.netgun.pl/pistolety/sprzedam/168435-walther-pdp-full-size-polymer-match-or-5",
-          "kind": "sprzedam",
-          "price": "4600 zł",
-          "price_value": 4600,
-          "condition": "Używany",
-          "thumbnail": "https://www.netgun.pl/thumbnails/image/168/168435/1794922888_6afc59881181cxo_350x350.jpg",
-          "category": "pistolety"
-        },
-        {
-          "id": "168415",
-          "title": "PISTOLET CHIAPPA 1911 FIELD GRADE 9MM PARA",
-          "url": "https://www.netgun.pl/pistolety/sprzedam/168415-pistolet-chiappa-1911-field-grade-9mm-para",
-          "kind": "sprzedam",
-          "price": "1799 zł",
-          "price_value": 1799,
-          "condition": "Używany",
-          "thumbnail": "https://www.netgun.pl/thumbnails/image/168/168415/1794913872_6afc36505f1cdxo_350x350.jpg",
-          "category": "pistolety"
-        },
-        {
-          "id": "168398",
-          "title": "Sejf Valberg",
-          "url": "https://www.netgun.pl/szafy-sejfy/sprzedam/168398-sejf-valberg",
-          "kind": "sprzedam",
-          "price": "1600 zł",
-          "price_value": 1600,
-          "condition": "Używany",
-          "thumbnail": "https://www.netgun.pl/thumbnails/image/168/168398/1794905173_6afc14556537axo_350x350.jpg",
-          "category": "szafy-sejfy"
-        }
-      ]
-    },
     {
       "date": "2026-11-18",
       "items": [
@@ -12167,6 +12077,231 @@
           "condition": "Używany",
           "thumbnail": "https://www.netgun.pl/thumbnails/image/168/168291/1794829457_6afaec91cdfb9xo_350x350.jpg",
           "category": "pistolety"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-03",
+      "items": [
+        {
+          "id": "167839",
+          "title": "CZ TS 2",
+          "url": "https://www.netgun.pl/pistolety/sprzedam/167839-cz-ts-2",
+          "kind": "sprzedam",
+          "price": "6000 zł",
+          "price_value": 6000,
+          "condition": "Używany",
+          "thumbnail": "https://www.netgun.pl/thumbnails/image/167/167839/1794483417_6af5a4d9735a7xo_350x350.jpg",
+          "category": "pistolety"
+        },
+        {
+          "id": "170146",
+          "title": "Glock 43x",
+          "url": "https://www.netgun.pl/pistolety/sprzedam/170146-glock-43x",
+          "kind": "sprzedam",
+          "price": "3000 zł",
+          "price_value": 3000,
+          "condition": "Nowy",
+          "thumbnail": "https://www.netgun.pl/thumbnails/image/170/170146/1796221689_6b102af9eb5d1xo_350x350.jpg",
+          "category": "pistolety"
+        },
+        {
+          "id": "170255",
+          "title": "Pistolet Canik SFx Rival-S kal. 9X19 mm chrom",
+          "url": "https://www.netgun.pl/pistolety/sprzedam/170255-pistolet-canik-sfx-rival-s-kal-9x19-mm-chrom",
+          "kind": "sprzedam",
+          "price": "4000 zł",
+          "price_value": 4000,
+          "condition": "Używany",
+          "thumbnail": "https://www.netgun.pl/thumbnails/image/170/170255/1796306992_6b1178301638bxo_350x350.jpg",
+          "category": "pistolety"
+        },
+        {
+          "id": "165897",
+          "title": "SMITH & WESSON 39 kaliber 9X19",
+          "url": "https://www.netgun.pl/pistolety/sprzedam/165897-smith-wesson-39-kaliber-9x19",
+          "kind": "sprzedam",
+          "price": "3300 zł",
+          "price_value": 3300,
+          "condition": "Używany",
+          "thumbnail": "https://www.netgun.pl/thumbnails/image/165/165897/1792695851_6ada5e2b1a8d1xo_350x350.jpg",
+          "category": "pistolety"
+        },
+        {
+          "id": "150580",
+          "title": "CZ 75 B NA 45-LECIE 45TH ANNIVERSARY",
+          "url": "https://www.netgun.pl/pistolety/sprzedam/150580-cz-75-b-na-45-lecie-45th-anniversary",
+          "kind": "sprzedam",
+          "price": "14900 zł",
+          "price_value": 14900,
+          "condition": "Używany",
+          "thumbnail": "https://www.netgun.pl/thumbnails/image/150/150580/1778001652_69fa26f4c69c0xo_350x350.jpg",
+          "category": "pistolety"
+        },
+        {
+          "id": "148438",
+          "title": "Luger P08 kompletny zestaw oficerski 1938 r. pełna zgodność",
+          "url": "https://www.netgun.pl/pistolety/sprzedam/148438-luger-p08-kompletny-zestaw-oficerski-1938-r-pelna-zgodnosc",
+          "kind": "sprzedam",
+          "price": "24900 zł",
+          "price_value": 24900,
+          "condition": "Używany",
+          "thumbnail": "https://www.netgun.pl/thumbnails/image/148/148438/1775594227_69d56af3c429fxo_350x350.jpg",
+          "category": "pistolety"
+        },
+        {
+          "id": "105499",
+          "title": "Parabellum Luger P-08 DWM 1918-1920",
+          "url": "https://www.netgun.pl/pistolety/sprzedam/105499-parabellum-luger-p-08-dwm-1918-1920",
+          "kind": "sprzedam",
+          "price": "6900 zł",
+          "price_value": 6900,
+          "condition": "Używany",
+          "thumbnail": "https://www.netgun.pl/thumbnails/image/105/105499/1711391203_6601c1e3399ecxo_350x350.jpg",
+          "category": "pistolety"
+        },
+        {
+          "id": "170216",
+          "title": "Cz P09F Nocturne 9x19mm",
+          "url": "https://www.netgun.pl/pistolety/sprzedam/170216-cz-p09f-nocturne-9x19mm",
+          "kind": "sprzedam",
+          "price": "2900 zł",
+          "price_value": 2900,
+          "condition": "Używany",
+          "thumbnail": "https://www.netgun.pl/thumbnails/image/170/170216/1796293671_6b1144275cf8exo_350x350.jpg",
+          "category": "pistolety"
+        },
+        {
+          "id": "170214",
+          "title": "Beretta 81; 7,65 browning / .32 acp; profesjonalnie odnowiona",
+          "url": "https://www.netgun.pl/pistolety/sprzedam/170214-beretta-81-765-browning-32-acp-profesjonalnie-odnowiona",
+          "kind": "sprzedam",
+          "price": "2500 zł",
+          "price_value": 2500,
+          "condition": "Używany",
+          "thumbnail": "https://www.netgun.pl/thumbnails/image/170/170214/1796293521_6b114391bb1dexo_350x350.jpg",
+          "category": "pistolety"
+        },
+        {
+          "id": "170173",
+          "title": "pm63 rak",
+          "url": "https://www.netgun.pl/pistolety/sprzedam/170173-pm63-rak",
+          "kind": "sprzedam",
+          "price": "1200 zł",
+          "price_value": 1200,
+          "condition": "Używany",
+          "thumbnail": "https://www.netgun.pl/thumbnails/image/170/170173/1796248426_6b10936ab93efxo_350x350.jpg",
+          "category": "pistolety"
+        },
+        {
+          "id": "170174",
+          "title": "Sprzedam PPS wz. 43",
+          "url": "https://www.netgun.pl/pistolety/sprzedam/170174-sprzedam-pps-wz-43",
+          "kind": "sprzedam",
+          "price": "1250 zł",
+          "price_value": 1250,
+          "condition": "Używany",
+          "thumbnail": "https://www.netgun.pl/thumbnails/image/170/170174/1796249646_6b10982ea02dbxo_350x350.jpg",
+          "category": "pistolety"
+        },
+        {
+          "id": "169489",
+          "title": "Vis wz. 1935 P.35(p)",
+          "url": "https://www.netgun.pl/pistolety/sprzedam/169489-vis-wz-1935-p35p",
+          "kind": "sprzedam",
+          "price": "10999 zł",
+          "price_value": 10999,
+          "condition": "Używany",
+          "thumbnail": "https://www.netgun.pl/thumbnails/image/169/169489/1795679465_6b07e4e9b4648xo_350x350.jpg",
+          "category": "pistolety"
+        },
+        {
+          "id": "169576",
+          "title": "FN High Power 9x19 #2",
+          "url": "https://www.netgun.pl/pistolety/sprzedam/169576-fn-high-power-9x19-2",
+          "kind": "sprzedam",
+          "price": "3500 zł",
+          "price_value": 3500,
+          "condition": "Używany",
+          "thumbnail": "https://www.netgun.pl/thumbnails/image/169/169576/1795767089_6b093b317aa8bxo_350x350.jpg",
+          "category": "pistolety"
+        },
+        {
+          "id": "169604",
+          "title": "FN High Power 9x19 #3",
+          "url": "https://www.netgun.pl/pistolety/sprzedam/169604-fn-high-power-9x19-3",
+          "kind": "sprzedam",
+          "price": "3750 zł",
+          "price_value": 3750,
+          "condition": "Używany",
+          "thumbnail": "https://www.netgun.pl/thumbnails/image/169/169604/1795780593_6b096ff1b0367xo_350x350.jpg",
+          "category": "pistolety"
+        },
+        {
+          "id": "170015",
+          "title": "Pistolet Husqvarna Vapenfabriks M40, kal. 9x19mm Luger [C6165]",
+          "url": "https://www.netgun.pl/pistolety/sprzedam/170015-pistolet-husqvarna-vapenfabriks-m40-kal-9x19mm-luger-c6165",
+          "kind": "sprzedam",
+          "price": "3450 zł",
+          "price_value": 3450,
+          "condition": "Używany",
+          "thumbnail": "https://www.netgun.pl/thumbnails/image/170/170015/1796118456_6b0e97b8884abxo_350x350.jpg",
+          "category": "pistolety"
+        },
+        {
+          "id": "169958",
+          "title": "Pistolet DWM Luger Seria 1900, kal. 7.65x21mm Para [C6254]",
+          "url": "https://www.netgun.pl/pistolety/sprzedam/169958-pistolet-dwm-luger-seria-1900-kal-765x21mm-para-c6254",
+          "kind": "sprzedam",
+          "price": "6850 zł",
+          "price_value": 6850,
+          "condition": "Używany",
+          "thumbnail": "https://www.netgun.pl/thumbnails/image/169/169958/1796050466_6b0d8e2256d84xo_350x350.jpg",
+          "category": "pistolety"
+        },
+        {
+          "id": "170104",
+          "title": "WALTHER PPK 7,65 BROWNING DOSTAWA W CENIE!",
+          "url": "https://www.netgun.pl/pistolety/sprzedam/170104-walther-ppk-765-browning-dostawa-w-cenie",
+          "kind": "sprzedam",
+          "price": "2000 zł",
+          "price_value": 2000,
+          "condition": "Używany",
+          "thumbnail": "https://www.netgun.pl/thumbnails/image/170/170104/1796164818_6b0f4cd2ad8b1xo_350x350.jpg",
+          "category": "pistolety"
+        },
+        {
+          "id": "170172",
+          "title": "Pistolet MAUSER 1914, kal. 7,65 Browning",
+          "url": "https://www.netgun.pl/pistolety/sprzedam/170172-pistolet-mauser-1914-kal-765-browning",
+          "kind": "sprzedam",
+          "price": "1500 zł",
+          "price_value": 1500,
+          "condition": "Używany",
+          "thumbnail": "https://www.netgun.pl/thumbnails/image/170/170172/1796248266_6b1092ca28870xo_350x350.jpg",
+          "category": "pistolety"
+        },
+        {
+          "id": "170243",
+          "title": "Szafa na broń S1 SIEGEN MAX KOMBI 18szt LEWA elektroniczny",
+          "url": "https://www.netgun.pl/szafy-sejfy/sprzedam/170243-szafa-na-bron-s1-siegen-max-kombi-18szt-lewa-elektroniczny",
+          "kind": "sprzedam",
+          "price": "1999 zł",
+          "price_value": 1999,
+          "condition": "Używany",
+          "thumbnail": "https://www.netgun.pl/thumbnails/image/170/170243/1796300527_6b115eefca0baxo_350x350.jpg",
+          "category": "szafy-sejfy"
+        },
+        {
+          "id": "170141",
+          "title": "Szafa s1",
+          "url": "https://www.netgun.pl/szafy-sejfy/sprzedam/170141-szafa-s1",
+          "kind": "sprzedam",
+          "price": "1253 900 zł",
+          "price_value": 1253900,
+          "condition": "Używany",
+          "thumbnail": "https://www.netgun.pl/thumbnails/image/170/170141/1796218903_6b10201743ea1xo_350x350.jpg",
+          "category": "szafy-sejfy"
         }
       ]
     }
