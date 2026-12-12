@@ -9004,6 +9004,54 @@
       "170963": {
         "title": "Pisotlet FN 502 tactical 22lr jak nowy",
         "first_seen": "2026-12-11"
+      },
+      "171070": {
+        "title": "CHIAPPA PAK-9",
+        "first_seen": "2026-12-12"
+      },
+      "171052": {
+        "title": "Walther PPS M2 9×19 mm – fabrycznie nowy, 4 magazynki, walizka",
+        "first_seen": "2026-12-12"
+      },
+      "165868": {
+        "title": "UZI Oryginalne 9x19mm",
+        "first_seen": "2026-12-12"
+      },
+      "171060": {
+        "title": "ERMA ESP 85A",
+        "first_seen": "2026-12-12"
+      },
+      "171061": {
+        "title": "ERMA ESP 85A",
+        "first_seen": "2026-12-12"
+      },
+      "171057": {
+        "title": "Glock 45 gen.6 celownik steiner mps-c zestaw",
+        "first_seen": "2026-12-12"
+      },
+      "171055": {
+        "title": "Beretta APX A1 9×19 mm – super stan,  walizka, 2 magazynki",
+        "first_seen": "2026-12-12"
+      },
+      "171050": {
+        "title": "Pistolet P-83",
+        "first_seen": "2026-12-12"
+      },
+      "144857": {
+        "title": "Glock45 gen5",
+        "first_seen": "2026-12-12"
+      },
+      "171045": {
+        "title": "Rak w bardzo dobrym stanie",
+        "first_seen": "2026-12-12"
+      },
+      "169558": {
+        "title": "Walther PPK, 7.65mmBr",
+        "first_seen": "2026-12-12"
+      },
+      "171034": {
+        "title": "Glock 17 Gen5 MOS – prawie NOWY",
+        "first_seen": "2026-12-12"
       }
     },
     "szafy-sejfy": {
@@ -9546,125 +9594,18 @@
       "170637": {
         "title": "Novcan Szafa na broń długą G3/S1/8/P",
         "first_seen": "2026-12-08"
+      },
+      "171032": {
+        "title": "Sejf-szafa na broń S1 ARSENAŁ 1243 na klucz",
+        "first_seen": "2026-12-12"
+      },
+      "171006": {
+        "title": "Szafa s1 na broń siegen 500088",
+        "first_seen": "2026-12-12"
       }
     }
   },
   "history": [
-    {
-      "date": "2026-11-25",
-      "items": [
-        {
-          "id": "169421",
-          "title": "PM63 - RAK - 11 w owalu - bez AMW",
-          "url": "https://www.netgun.pl/pistolety/sprzedam/169421-pm63-rak-11-w-owalu-bez-amw",
-          "kind": "sprzedam",
-          "price": "650 zł",
-          "price_value": 650,
-          "condition": "Używany",
-          "thumbnail": "https://www.netgun.pl/thumbnails/image/169/169421/1795619011_6b06f8c397452xo_350x350.jpg",
-          "category": "pistolety"
-        },
-        {
-          "id": "169412",
-          "title": "Pistolet Springfield Hellcat Pro 9mm",
-          "url": "https://www.netgun.pl/pistolety/sprzedam/169412-pistolet-springfield-hellcat-pro-9mm",
-          "kind": "sprzedam",
-          "price": "2500 zł",
-          "price_value": 2500,
-          "condition": "Używany",
-          "thumbnail": "https://www.netgun.pl/thumbnails/image/169/169412/1795615064_6b06e9589d3e7xo_350x350.jpg",
-          "category": "pistolety"
-        },
-        {
-          "id": "169437",
-          "title": "SIG SAUER P938 EXTREME kal. 9x19",
-          "url": "https://www.netgun.pl/pistolety/sprzedam/169437-sig-sauer-p938-extreme-kal-9x19",
-          "kind": "sprzedam",
-          "price": "5250 zł",
-          "price_value": 5250,
-          "condition": "Używany",
-          "thumbnail": "https://www.netgun.pl/thumbnails/image/169/169437/pistoletxo_350x350.jpg",
-          "category": "pistolety"
-        },
-        {
-          "id": "169438",
-          "title": "Sprzedam Glock 45 z kolimatorem Vortex Defender ST",
-          "url": "https://www.netgun.pl/pistolety/sprzedam/169438-sprzedam-glock-45-z-kolimatorem-vortex-defender-st",
-          "kind": "sprzedam",
-          "price": "4500 zł",
-          "price_value": 4500,
-          "condition": "Używany",
-          "thumbnail": "https://www.netgun.pl/thumbnails/image/169/169438/1795627286_6b07191677a2fxo_350x350.jpg",
-          "category": "pistolety"
-        },
-        {
-          "id": "169428",
-          "title": "Sig Sauer P320 Compact",
-          "url": "https://www.netgun.pl/pistolety/sprzedam/169428-sig-sauer-p320-compact",
-          "kind": "sprzedam",
-          "price": "5500 zł",
-          "price_value": 5500,
-          "condition": "Używany",
-          "thumbnail": "https://www.netgun.pl/images/announcement_thumb.png",
-          "category": "pistolety"
-        },
-        {
-          "id": "169431",
-          "title": "CZ Shadow 2 Compact Special Edition w kolorze brązowo-złotym.",
-          "url": "https://www.netgun.pl/pistolety/sprzedam/169431-cz-shadow-2-compact-special-edition-w-kolorze-brazowo-zlotym",
-          "kind": "sprzedam",
-          "price": "6500 zł",
-          "price_value": 6500,
-          "condition": "Używany",
-          "thumbnail": "https://www.netgun.pl/thumbnails/image/169/169431/1795625117_6b07109d981faxo_350x350.jpg",
-          "category": "pistolety"
-        },
-        {
-          "id": "165291",
-          "title": "Pistolet Beretta 92 XI Squalo kal. 9x19",
-          "url": "https://www.netgun.pl/pistolety/sprzedam/165291-pistolet-beretta-92-xi-squalo-kal-9x19",
-          "kind": "sprzedam",
-          "price": "6300 zł",
-          "price_value": 6300,
-          "condition": "Używany",
-          "thumbnail": "https://www.netgun.pl/thumbnails/image/165/165291/1792241935_6ad3710fe35a7xo_350x350.jpg",
-          "category": "pistolety"
-        },
-        {
-          "id": "165524",
-          "title": "CZ 75 B 45th Anniversary Limited Edition",
-          "url": "https://www.netgun.pl/pistolety/sprzedam/165524-cz-75-b-45th-anniversary-limited-edition",
-          "kind": "sprzedam",
-          "price": "16000 zł",
-          "price_value": 16000,
-          "condition": "Używany",
-          "thumbnail": "https://www.netgun.pl/thumbnails/image/165/165524/1792412982_6ad60d36e89dexo_350x350.jpg",
-          "category": "pistolety"
-        },
-        {
-          "id": "169399",
-          "title": "Pistolet automatyczny Stieczkina APS (semiauto)",
-          "url": "https://www.netgun.pl/pistolety/sprzedam/169399-pistolet-automatyczny-stieczkina-aps-semiauto",
-          "kind": "sprzedam",
-          "price": "17000 zł",
-          "price_value": 17000,
-          "condition": "Używany",
-          "thumbnail": "https://www.netgun.pl/thumbnails/image/169/169399/1795608837_6b06d1054b29dxo_350x350.jpg",
-          "category": "pistolety"
-        },
-        {
-          "id": "169417",
-          "title": "Sprzedam Sejf antywłamaniowy S1 Arsenał 30",
-          "url": "https://www.netgun.pl/szafy-sejfy/sprzedam/169417-sprzedam-sejf-antywlamaniowy-s1-arsenal-30",
-          "kind": "sprzedam",
-          "price": "400 zł",
-          "price_value": 400,
-          "condition": "Używany",
-          "thumbnail": "https://www.netgun.pl/images/announcement_thumb.png",
-          "category": "szafy-sejfy"
-        }
-      ]
-    },
     {
       "date": "2026-11-26",
       "items": [
@@ -12719,6 +12660,165 @@
           "condition": "Używany",
           "thumbnail": "https://www.netgun.pl/thumbnails/image/170/170963/1796918553_6b1acd19af83cxo_350x350.jpg",
           "category": "pistolety"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-12",
+      "items": [
+        {
+          "id": "171070",
+          "title": "CHIAPPA PAK-9",
+          "url": "https://www.netgun.pl/pistolety/sprzedam/171070-chiappa-pak-9",
+          "kind": "sprzedam",
+          "price": "4200 zł",
+          "price_value": 4200,
+          "condition": "Używany",
+          "thumbnail": "https://www.netgun.pl/thumbnails/image/171/171070/1797023670_6b1c67b6435a4xo_350x350.jpg",
+          "category": "pistolety"
+        },
+        {
+          "id": "171052",
+          "title": "Walther PPS M2 9×19 mm – fabrycznie nowy, 4 magazynki, walizka",
+          "url": "https://www.netgun.pl/pistolety/sprzedam/171052-walther-pps-m2-919-mm-fabrycznie-nowy-4-magazynki-walizka",
+          "kind": "sprzedam",
+          "price": "2100 zł",
+          "price_value": 2100,
+          "condition": "Nowy",
+          "thumbnail": "https://www.netgun.pl/thumbnails/image/171/171052/1797006263_6b1c23b701eaaxo_350x350.jpg",
+          "category": "pistolety"
+        },
+        {
+          "id": "165868",
+          "title": "UZI Oryginalne 9x19mm",
+          "url": "https://www.netgun.pl/pistolety/sprzedam/165868-uzi-oryginalne-9x19mm",
+          "kind": "sprzedam",
+          "price": "2999 zł",
+          "price_value": 2999,
+          "condition": "Używany",
+          "thumbnail": "https://www.netgun.pl/thumbnails/image/165/165868/1792677836_6ada17cc61fe8xo_350x350.jpg",
+          "category": "pistolety"
+        },
+        {
+          "id": "171060",
+          "title": "ERMA ESP 85A",
+          "url": "https://www.netgun.pl/pistolety/sprzedam/171060-erma-esp-85a",
+          "kind": "sprzedam",
+          "price": "3400 zł",
+          "price_value": 3400,
+          "condition": "Używany",
+          "thumbnail": "https://www.netgun.pl/thumbnails/image/171/171060/1797011437_6b1c37ed77b1bxo_350x350.jpg",
+          "category": "pistolety"
+        },
+        {
+          "id": "171061",
+          "title": "ERMA ESP 85A",
+          "url": "https://www.netgun.pl/pistolety/sprzedam/171061-erma-esp-85a",
+          "kind": "sprzedam",
+          "price": "3400 zł",
+          "price_value": 3400,
+          "condition": "Używany",
+          "thumbnail": "https://www.netgun.pl/images/announcement_thumb.png",
+          "category": "pistolety"
+        },
+        {
+          "id": "171057",
+          "title": "Glock 45 gen.6 celownik steiner mps-c zestaw",
+          "url": "https://www.netgun.pl/pistolety/sprzedam/171057-glock-45-gen6-celownik-steiner-mps-c-zestaw",
+          "kind": "sprzedam",
+          "price": "4100 zł",
+          "price_value": 4100,
+          "condition": "Używany",
+          "thumbnail": "https://www.netgun.pl/thumbnails/image/171/171057/1797008441_6b1c2c394484dxo_350x350.jpg",
+          "category": "pistolety"
+        },
+        {
+          "id": "171055",
+          "title": "Beretta APX A1 9×19 mm – super stan,  walizka, 2 magazynki",
+          "url": "https://www.netgun.pl/pistolety/sprzedam/171055-beretta-apx-a1-919-mm-super-stan-walizka-2-magazynki",
+          "kind": "sprzedam",
+          "price": "1950 zł",
+          "price_value": 1950,
+          "condition": "Używany",
+          "thumbnail": "https://www.netgun.pl/thumbnails/image/171/171055/1797006763_6b1c25ab745caxo_350x350.jpg",
+          "category": "pistolety"
+        },
+        {
+          "id": "171050",
+          "title": "Pistolet P-83",
+          "url": "https://www.netgun.pl/pistolety/sprzedam/171050-pistolet-p-83",
+          "kind": "sprzedam",
+          "price": "1650 zł",
+          "price_value": 1650,
+          "condition": "Używany",
+          "thumbnail": "https://www.netgun.pl/thumbnails/image/171/171050/1797004057_6b1c1b19297bexo_350x350.jpg",
+          "category": "pistolety"
+        },
+        {
+          "id": "144857",
+          "title": "Glock45 gen5",
+          "url": "https://www.netgun.pl/pistolety/sprzedam/144857-glock45-gen5",
+          "kind": "sprzedam",
+          "price": "1900 zł",
+          "price_value": 1900,
+          "condition": "Używany",
+          "thumbnail": "https://www.netgun.pl/thumbnails/image/144/144857/1771771601_699b16d1c0aa7xo_350x350.jpg",
+          "category": "pistolety"
+        },
+        {
+          "id": "171045",
+          "title": "Rak w bardzo dobrym stanie",
+          "url": "https://www.netgun.pl/pistolety/sprzedam/171045-rak-w-bardzo-dobrym-stanie",
+          "kind": "sprzedam",
+          "price": "1000 zł",
+          "price_value": 1000,
+          "condition": "Używany",
+          "thumbnail": "https://www.netgun.pl/thumbnails/image/171/171045/1797000563_6b1c0d73029d7xo_350x350.jpg",
+          "category": "pistolety"
+        },
+        {
+          "id": "169558",
+          "title": "Walther PPK, 7.65mmBr",
+          "url": "https://www.netgun.pl/pistolety/sprzedam/169558-walther-ppk-765mmbr",
+          "kind": "sprzedam",
+          "price": "1650 zł",
+          "price_value": 1650,
+          "condition": "Używany",
+          "thumbnail": "https://www.netgun.pl/thumbnails/image/169/169558/1795724474_6b0894baa5ca3xo_350x350.jpg",
+          "category": "pistolety"
+        },
+        {
+          "id": "171034",
+          "title": "Glock 17 Gen5 MOS – prawie NOWY",
+          "url": "https://www.netgun.pl/pistolety/sprzedam/171034-glock-17-gen5-mos-prawie-nowy",
+          "kind": "sprzedam",
+          "price": "3100 zł",
+          "price_value": 3100,
+          "condition": "Używany",
+          "thumbnail": "https://www.netgun.pl/thumbnails/image/171/171034/1796992969_6b1befc965af7xo_350x350.jpg",
+          "category": "pistolety"
+        },
+        {
+          "id": "171032",
+          "title": "Sejf-szafa na broń S1 ARSENAŁ 1243 na klucz",
+          "url": "https://www.netgun.pl/szafy-sejfy/sprzedam/171032-sejf-szafa-na-bron-s1-arsenal-1243-na-klucz",
+          "kind": "sprzedam",
+          "price": "1200 zł",
+          "price_value": 1200,
+          "condition": "Używany",
+          "thumbnail": "https://www.netgun.pl/thumbnails/image/171/171032/1796993789_6b1bf2fd37ad0xo_350x350.jpg",
+          "category": "szafy-sejfy"
+        },
+        {
+          "id": "171006",
+          "title": "Szafa s1 na broń siegen 500088",
+          "url": "https://www.netgun.pl/szafy-sejfy/sprzedam/171006-szafa-s1-na-bron-siegen-500088",
+          "kind": "sprzedam",
+          "price": "1000 zł",
+          "price_value": 1000,
+          "condition": "Używany",
+          "thumbnail": "https://www.netgun.pl/thumbnails/image/171/171006/1796977569_6b1bb3a12c6b8xo_350x350.jpg",
+          "category": "szafy-sejfy"
         }
       ]
     }
