@@ -9340,6 +9340,62 @@
       "170058": {
         "title": "CANIK TP9 SFX RIVAL-S Chrome",
         "first_seen": "2026-12-16"
+      },
+      "171556": {
+        "title": "CZ P09 C  NOCTURNE FDA",
+        "first_seen": "2026-12-16"
+      },
+      "169681": {
+        "title": "GLOCK MOS FS",
+        "first_seen": "2026-12-16"
+      },
+      "169363": {
+        "title": "Kupię oryginalne magazynki do HK SFP9",
+        "first_seen": "2026-12-16"
+      },
+      "171563": {
+        "title": "Steyr L9A2 dodatkowy magazynek, gwarancja",
+        "first_seen": "2026-12-16"
+      },
+      "171564": {
+        "title": "Karabinek Diamondback DB9R kal 9x19mm",
+        "first_seen": "2026-12-16"
+      },
+      "171560": {
+        "title": "Na sprzedaż: Morini CM200 EI  zestaw wyczynowy",
+        "first_seen": "2026-12-16"
+      },
+      "169802": {
+        "title": "Taurus PT 99 AFS (Beretta 92)",
+        "first_seen": "2026-12-16"
+      },
+      "171546": {
+        "title": "Konwersja Hammerli 280 na kal 32 S&W Long Wadcutter",
+        "first_seen": "2026-12-16"
+      },
+      "171552": {
+        "title": "Glock 45 MOS Tactical Gen. 5 – 500 strzałów",
+        "first_seen": "2026-12-16"
+      },
+      "167401": {
+        "title": "Canik Metę SFT PRO",
+        "first_seen": "2026-12-16"
+      },
+      "171544": {
+        "title": "Kimber 1911 Custom 45 ACP",
+        "first_seen": "2026-12-16"
+      },
+      "170073": {
+        "title": "Glock 19 Gen5 + przyrządy Larry Vickers Wilson Combat",
+        "first_seen": "2026-12-16"
+      },
+      "171529": {
+        "title": "Ruger Mark IV 22/45 LITE, DIAMOND GREY",
+        "first_seen": "2026-12-16"
+      },
+      "171531": {
+        "title": "Canik TP9 SFX",
+        "first_seen": "2026-12-16"
       }
     },
     "szafy-sejfy": {
@@ -12635,6 +12691,160 @@
     {
       "date": "2026-12-16",
       "items": [
+        {
+          "id": "171556",
+          "title": "CZ P09 C  NOCTURNE FDA",
+          "url": "https://www.netgun.pl/pistolety/sprzedam/171556-cz-p09-c-nocturne-fda",
+          "kind": "sprzedam",
+          "price": "2900 zł",
+          "price_value": 2900,
+          "condition": "Używany",
+          "thumbnail": "https://www.netgun.pl/thumbnails/image/171/171556/1797437899_6b22b9cbd9546xo_350x350.jpg",
+          "category": "pistolety"
+        },
+        {
+          "id": "169681",
+          "title": "GLOCK MOS FS",
+          "url": "https://www.netgun.pl/pistolety/sprzedam/169681-glock-mos-fs",
+          "kind": "sprzedam",
+          "price": "3690 zł",
+          "price_value": 3690,
+          "condition": "Używany",
+          "thumbnail": "https://www.netgun.pl/thumbnails/image/169/169681/1795818506_6b0a040a9d54fxo_350x350.jpg",
+          "category": "pistolety"
+        },
+        {
+          "id": "169363",
+          "title": "Kupię oryginalne magazynki do HK SFP9",
+          "url": "https://www.netgun.pl/pistolety/kupie/169363-kupie-oryginalne-magazynki-do-hk-sfp9",
+          "kind": "kupie",
+          "price": "9 100 zł",
+          "price_value": 9100,
+          "condition": "Używany",
+          "thumbnail": "https://www.netgun.pl/images/announcement_thumb.png",
+          "category": "pistolety"
+        },
+        {
+          "id": "171563",
+          "title": "Steyr L9A2 dodatkowy magazynek, gwarancja",
+          "url": "https://www.netgun.pl/pistolety/sprzedam/171563-steyr-l9a2-dodatkowy-magazynek-gwarancja",
+          "kind": "sprzedam",
+          "price": "2000 zł",
+          "price_value": 2000,
+          "condition": "Używany",
+          "thumbnail": "https://www.netgun.pl/thumbnails/image/171/171563/1797444626_6b22d41205df7xo_350x350.jpg",
+          "category": "pistolety"
+        },
+        {
+          "id": "171564",
+          "title": "Karabinek Diamondback DB9R kal 9x19mm",
+          "url": "https://www.netgun.pl/pistolety/sprzedam/171564-karabinek-diamondback-db9r-kal-9x19mm",
+          "kind": "sprzedam",
+          "price": "4000 zł",
+          "price_value": 4000,
+          "condition": "Używany",
+          "thumbnail": "https://www.netgun.pl/thumbnails/image/171/171564/1797445405_6b22d71d64cd7xo_350x350.jpg",
+          "category": "pistolety"
+        },
+        {
+          "id": "171560",
+          "title": "Na sprzedaż: Morini CM200 EI  zestaw wyczynowy",
+          "url": "https://www.netgun.pl/pistolety/sprzedam/171560-na-sprzedaz-morini-cm200-ei-zestaw-wyczynowy",
+          "kind": "sprzedam",
+          "price": "9800 zł",
+          "price_value": 9800,
+          "condition": "Używany",
+          "thumbnail": "https://www.netgun.pl/thumbnails/image/171/171560/1797441881_6b22c95959162xo_350x350.jpg",
+          "category": "pistolety"
+        },
+        {
+          "id": "169802",
+          "title": "Taurus PT 99 AFS (Beretta 92)",
+          "url": "https://www.netgun.pl/pistolety/sprzedam/169802-taurus-pt-99-afs-beretta-92",
+          "kind": "sprzedam",
+          "price": "2100 zł",
+          "price_value": 2100,
+          "condition": "Używany",
+          "thumbnail": "https://www.netgun.pl/thumbnails/image/169/169802/1795952409_6b0c0f193e00axo_350x350.jpg",
+          "category": "pistolety"
+        },
+        {
+          "id": "171546",
+          "title": "Konwersja Hammerli 280 na kal 32 S&W Long Wadcutter",
+          "url": "https://www.netgun.pl/pistolety/sprzedam/171546-konwersja-hammerli-280-na-kal-32-sw-long-wadcutter",
+          "kind": "sprzedam",
+          "price": "1500 zł",
+          "price_value": 1500,
+          "condition": "Używany",
+          "thumbnail": "https://www.netgun.pl/images/announcement_thumb.png",
+          "category": "pistolety"
+        },
+        {
+          "id": "171552",
+          "title": "Glock 45 MOS Tactical Gen. 5 – 500 strzałów",
+          "url": "https://www.netgun.pl/pistolety/sprzedam/171552-glock-45-mos-tactical-gen-5-500-strzalow",
+          "kind": "sprzedam",
+          "price": "3300 zł",
+          "price_value": 3300,
+          "condition": "Używany",
+          "thumbnail": "https://www.netgun.pl/thumbnails/image/171/171552/1797437031_6b22b667b1719xo_350x350.jpg",
+          "category": "pistolety"
+        },
+        {
+          "id": "167401",
+          "title": "Canik Metę SFT PRO",
+          "url": "https://www.netgun.pl/pistolety/sprzedam/167401-canik-mete-sft-pro",
+          "kind": "sprzedam",
+          "price": "2800 zł",
+          "price_value": 2800,
+          "condition": "Używany",
+          "thumbnail": "https://www.netgun.pl/thumbnails/image/167/167401/1794074265_6aef6699326ddxo_350x350.jpg",
+          "category": "pistolety"
+        },
+        {
+          "id": "171544",
+          "title": "Kimber 1911 Custom 45 ACP",
+          "url": "https://www.netgun.pl/pistolety/sprzedam/171544-kimber-1911-custom-45-acp",
+          "kind": "sprzedam",
+          "price": "5800 zł",
+          "price_value": 5800,
+          "condition": "Używany",
+          "thumbnail": "https://www.netgun.pl/thumbnails/image/171/171544/1797430475_6b229ccbb4005xo_350x350.jpg",
+          "category": "pistolety"
+        },
+        {
+          "id": "170073",
+          "title": "Glock 19 Gen5 + przyrządy Larry Vickers Wilson Combat",
+          "url": "https://www.netgun.pl/pistolety/sprzedam/170073-glock-19-gen5-przyrzady-larry-vickers-wilson-combat",
+          "kind": "sprzedam",
+          "price": "2200 zł",
+          "price_value": 2200,
+          "condition": "Używany",
+          "thumbnail": "https://www.netgun.pl/thumbnails/image/170/170073/1796151306_6b0f180ad32e4xo_350x350.jpg",
+          "category": "pistolety"
+        },
+        {
+          "id": "171529",
+          "title": "Ruger Mark IV 22/45 LITE, DIAMOND GREY",
+          "url": "https://www.netgun.pl/pistolety/sprzedam/171529-ruger-mark-iv-2245-lite-diamond-grey",
+          "kind": "sprzedam",
+          "price": "2900 zł",
+          "price_value": 2900,
+          "condition": "Używany",
+          "thumbnail": "https://www.netgun.pl/thumbnails/image/171/171529/1797421672_6b227a6838b90xo_350x350.jpg",
+          "category": "pistolety"
+        },
+        {
+          "id": "171531",
+          "title": "Canik TP9 SFX",
+          "url": "https://www.netgun.pl/pistolety/sprzedam/171531-canik-tp9-sfx",
+          "kind": "sprzedam",
+          "price": "1900 zł",
+          "price_value": 1900,
+          "condition": "Używany",
+          "thumbnail": "https://www.netgun.pl/thumbnails/image/171/171531/1797422025_6b227bc9ac5b6xo_350x350.jpg",
+          "category": "pistolety"
+        },
         {
           "id": "171319",
           "title": "Pistolet CZ 75B OMEGA 9X19",
