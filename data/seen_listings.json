@@ -9396,6 +9396,46 @@
       "171531": {
         "title": "Canik TP9 SFX",
         "first_seen": "2026-12-16"
+      },
+      "171617": {
+        "title": "Glock 45 MOS z kolimatorem Vortex ST Defender",
+        "first_seen": "2026-12-17"
+      },
+      "171616": {
+        "title": "Glock hunter edition coa.",
+        "first_seen": "2026-12-17"
+      },
+      "169571": {
+        "title": "Springfield Echelon 4.0c - chwyt i magazynki",
+        "first_seen": "2026-12-17"
+      },
+      "168247": {
+        "title": "Echelon compact - 4.0c 3dot + grip + kabury",
+        "first_seen": "2026-12-17"
+      },
+      "171602": {
+        "title": "TOKARIEV TT WZ33",
+        "first_seen": "2026-12-17"
+      },
+      "171593": {
+        "title": "CZ TS2 Silver",
+        "first_seen": "2026-12-17"
+      },
+      "170060": {
+        "title": "Beretta M9A4",
+        "first_seen": "2026-12-17"
+      },
+      "171586": {
+        "title": "SIG p320 x-full zestaw",
+        "first_seen": "2026-12-17"
+      },
+      "167389": {
+        "title": "Ruger Mark IV Target 5,5” (stainless)",
+        "first_seen": "2026-12-17"
+      },
+      "170152": {
+        "title": "Glock 30 Gen4 , .45ACP - Jak nowy",
+        "first_seen": "2026-12-17"
       }
     },
     "szafy-sejfy": {
@@ -9946,158 +9986,18 @@
       "171006": {
         "title": "Szafa s1 na broń siegen 500088",
         "first_seen": "2026-12-12"
+      },
+      "171618": {
+        "title": "Sejf S1, min 12 sztuk broni długiej",
+        "first_seen": "2026-12-17"
+      },
+      "171581": {
+        "title": "Szafa na broń, sejf S1 Remscheid na 3 sztuki broni długiej",
+        "first_seen": "2026-12-17"
       }
     }
   },
   "history": [
-    {
-      "date": "2026-12-01",
-      "items": [
-        {
-          "id": "169949",
-          "title": "HS Spriengfield Echelon",
-          "url": "https://www.netgun.pl/pistolety/sprzedam/169949-hs-spriengfield-echelon",
-          "kind": "sprzedam",
-          "price": "3700 zł",
-          "price_value": 3700,
-          "condition": "Używany",
-          "thumbnail": "https://www.netgun.pl/thumbnails/image/169/169949/1796046013_6b0d7cbdb0023xo_350x350.jpg",
-          "category": "pistolety"
-        },
-        {
-          "id": "169909",
-          "title": "Echelon 4.5\" U-notch 9x19mm",
-          "url": "https://www.netgun.pl/pistolety/sprzedam/169909-echelon-45-u-notch-9x19mm",
-          "kind": "sprzedam",
-          "price": "2500 zł",
-          "price_value": 2500,
-          "condition": "Używany",
-          "thumbnail": "https://www.netgun.pl/thumbnails/image/169/169909/1796031810_6b0d45420d540xo_350x350.jpg",
-          "category": "pistolety"
-        },
-        {
-          "id": "147041",
-          "title": "Sprzedam Canik Mete MC9 L cal. 9x19",
-          "url": "https://www.netgun.pl/pistolety/sprzedam/147041-sprzedam-canik-mete-mc9-l-cal-9x19",
-          "kind": "sprzedam",
-          "price": "2240 zł",
-          "price_value": 2240,
-          "condition": "Używany",
-          "thumbnail": "https://www.netgun.pl/thumbnails/image/147/147041/1774183489_69bfe4414c2a9xo_350x350.jpg",
-          "category": "pistolety"
-        },
-        {
-          "id": "169991",
-          "title": "Walther P1 9x19",
-          "url": "https://www.netgun.pl/pistolety/sprzedam/169991-walther-p1-9x19",
-          "kind": "sprzedam",
-          "price": "2350 zł",
-          "price_value": 2350,
-          "condition": "Używany",
-          "thumbnail": "https://www.netgun.pl/thumbnails/image/169/169991/1796068694_6b0dd5564c391xo_350x350.jpg",
-          "category": "pistolety"
-        },
-        {
-          "id": "169984",
-          "title": "Sig Sauer P320 Compact 9x19 B5",
-          "url": "https://www.netgun.pl/pistolety/sprzedam/169984-sig-sauer-p320-compact-9x19-b5",
-          "kind": "sprzedam",
-          "price": "2700 zł",
-          "price_value": 2700,
-          "condition": "Używany",
-          "thumbnail": "https://www.netgun.pl/thumbnails/image/169/169984/1796066091_6b0dcb2b41599xo_350x350.jpg",
-          "category": "pistolety"
-        },
-        {
-          "id": "169959",
-          "title": "Pistolet H&K P30L",
-          "url": "https://www.netgun.pl/pistolety/sprzedam/169959-pistolet-hk-p30l",
-          "kind": "sprzedam",
-          "price": "4300 zł",
-          "price_value": 4300,
-          "condition": "Używany",
-          "thumbnail": "https://www.netgun.pl/thumbnails/image/169/169959/1796050840_6b0d8f98a10cexo_350x350.jpg",
-          "category": "pistolety"
-        },
-        {
-          "id": "169960",
-          "title": "Pistolet SIG SAUER P220, kal. 9mm Luger",
-          "url": "https://www.netgun.pl/pistolety/sprzedam/169960-pistolet-sig-sauer-p220-kal-9mm-luger",
-          "kind": "sprzedam",
-          "price": "3500 zł",
-          "price_value": 3500,
-          "condition": "Używany",
-          "thumbnail": "https://www.netgun.pl/thumbnails/image/169/169960/1796051017_6b0d904952bc0xo_350x350.jpg",
-          "category": "pistolety"
-        },
-        {
-          "id": "169921",
-          "title": "Pistolet SIG SAUER P226, kal. 9mm Luger",
-          "url": "https://www.netgun.pl/pistolety/sprzedam/169921-pistolet-sig-sauer-p226-kal-9mm-luger",
-          "kind": "sprzedam",
-          "price": "3400 zł",
-          "price_value": 3400,
-          "condition": "Używany",
-          "thumbnail": "https://www.netgun.pl/thumbnails/image/169/169921/1796039957_6b0d651591292xo_350x350.jpg",
-          "category": "pistolety"
-        },
-        {
-          "id": "169922",
-          "title": "Pistolet Desert Eagle Mark XIX kaliber 44 Magnum.",
-          "url": "https://www.netgun.pl/pistolety/sprzedam/169922-pistolet-desert-eagle-mark-xix-kaliber-44-magnum",
-          "kind": "sprzedam",
-          "price": "6500 zł",
-          "price_value": 6500,
-          "condition": "Używany",
-          "thumbnail": "https://www.netgun.pl/thumbnails/image/169/169922/1796041066_6b0d696adcd6fxo_350x350.jpg",
-          "category": "pistolety"
-        },
-        {
-          "id": "169925",
-          "title": "RIA TAC ULTRA FS , Kaliber 9x19",
-          "url": "https://www.netgun.pl/pistolety/sprzedam/169925-ria-tac-ultra-fs-kaliber-9x19",
-          "kind": "sprzedam",
-          "price": "3700 zł",
-          "price_value": 3700,
-          "condition": "Używany",
-          "thumbnail": "https://www.netgun.pl/thumbnails/image/169/169925/1796041697_6b0d6be1d0c2bxo_350x350.jpg",
-          "category": "pistolety"
-        },
-        {
-          "id": "169906",
-          "title": "CZ P07",
-          "url": "https://www.netgun.pl/pistolety/sprzedam/169906-cz-p07",
-          "kind": "sprzedam",
-          "price": "2000 zł",
-          "price_value": 2000,
-          "condition": "Używany",
-          "thumbnail": "https://www.netgun.pl/thumbnails/image/169/169906/1796028260_6b0d37646658exo_350x350.jpg",
-          "category": "pistolety"
-        },
-        {
-          "id": "169940",
-          "title": "szafa sigen max 70cm x 43cm x 150",
-          "url": "https://www.netgun.pl/szafy-sejfy/sprzedam/169940-szafa-sigen-max-70cm-x-43cm-x-150",
-          "kind": "sprzedam",
-          "price": "2000 zł",
-          "price_value": 2000,
-          "condition": "Używany",
-          "thumbnail": "https://www.netgun.pl/thumbnails/image/169/169940/1796043520_6b0d7300b0986xo_350x350.jpg",
-          "category": "szafy-sejfy"
-        },
-        {
-          "id": "169885",
-          "title": "Kupię sejf szafę S1",
-          "url": "https://www.netgun.pl/szafy-sejfy/kupie/169885-kupie-sejf-szafe-s1",
-          "kind": "kupie",
-          "price": "1000 zł",
-          "price_value": 1000,
-          "condition": "Używany",
-          "thumbnail": "https://www.netgun.pl/images/announcement_thumb.png",
-          "category": "szafy-sejfy"
-        }
-      ]
-    },
     {
       "date": "2026-12-02",
       "items": [
@@ -13064,6 +12964,143 @@
           "condition": "Używany",
           "thumbnail": "https://www.netgun.pl/thumbnails/image/170/170058/1796146992_6b0f0730524fdxo_350x350.jpg",
           "category": "pistolety"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-17",
+      "items": [
+        {
+          "id": "171617",
+          "title": "Glock 45 MOS z kolimatorem Vortex ST Defender",
+          "url": "https://www.netgun.pl/pistolety/sprzedam/171617-glock-45-mos-z-kolimatorem-vortex-st-defender",
+          "kind": "sprzedam",
+          "price": "4200 zł",
+          "price_value": 4200,
+          "condition": "Używany",
+          "thumbnail": "https://www.netgun.pl/thumbnails/image/171/171617/1797524940_6b240dcc98087xo_350x350.jpg",
+          "category": "pistolety"
+        },
+        {
+          "id": "171616",
+          "title": "Glock hunter edition coa.",
+          "url": "https://www.netgun.pl/pistolety/sprzedam/171616-glock-hunter-edition-coa",
+          "kind": "sprzedam",
+          "price": "6000 zł",
+          "price_value": 6000,
+          "condition": "Używany",
+          "thumbnail": "https://www.netgun.pl/thumbnails/image/171/171616/1797522320_6b240390db555xo_350x350.jpg",
+          "category": "pistolety"
+        },
+        {
+          "id": "169571",
+          "title": "Springfield Echelon 4.0c - chwyt i magazynki",
+          "url": "https://www.netgun.pl/pistolety/sprzedam/169571-springfield-echelon-40c-chwyt-i-magazynki",
+          "kind": "sprzedam",
+          "price": "570 zł",
+          "price_value": 570,
+          "condition": "Używany",
+          "thumbnail": "https://www.netgun.pl/thumbnails/image/169/169571/1795733319_6b08b74700396xo_350x350.jpg",
+          "category": "pistolety"
+        },
+        {
+          "id": "168247",
+          "title": "Echelon compact - 4.0c 3dot + grip + kabury",
+          "url": "https://www.netgun.pl/pistolety/sprzedam/168247-echelon-compact-40c-3dot-grip-kabury",
+          "kind": "sprzedam",
+          "price": "2700 zł",
+          "price_value": 2700,
+          "condition": "Używany",
+          "thumbnail": "https://www.netgun.pl/thumbnails/image/168/168247/1794774593_6afa16414036cxo_350x350.jpg",
+          "category": "pistolety"
+        },
+        {
+          "id": "171602",
+          "title": "TOKARIEV TT WZ33",
+          "url": "https://www.netgun.pl/pistolety/sprzedam/171602-tokariev-tt-wz33",
+          "kind": "sprzedam",
+          "price": "3450 zł",
+          "price_value": 3450,
+          "condition": "Używany",
+          "thumbnail": "https://www.netgun.pl/thumbnails/image/171/171602/1797510271_6b23d47f45dd4xo_350x350.jpg",
+          "category": "pistolety"
+        },
+        {
+          "id": "171593",
+          "title": "CZ TS2 Silver",
+          "url": "https://www.netgun.pl/pistolety/sprzedam/171593-cz-ts2-silver",
+          "kind": "sprzedam",
+          "price": "5000 zł",
+          "price_value": 5000,
+          "condition": "Używany",
+          "thumbnail": "https://www.netgun.pl/thumbnails/image/171/171593/1797501217_6b23b1215cee4xo_350x350.jpg",
+          "category": "pistolety"
+        },
+        {
+          "id": "170060",
+          "title": "Beretta M9A4",
+          "url": "https://www.netgun.pl/pistolety/sprzedam/170060-beretta-m9a4",
+          "kind": "sprzedam",
+          "price": "5700 zł",
+          "price_value": 5700,
+          "condition": "Używany",
+          "thumbnail": "https://www.netgun.pl/thumbnails/image/170/170060/1796147086_6b0f078e2c747xo_350x350.jpg",
+          "category": "pistolety"
+        },
+        {
+          "id": "171586",
+          "title": "SIG p320 x-full zestaw",
+          "url": "https://www.netgun.pl/pistolety/sprzedam/171586-sig-p320-x-full-zestaw",
+          "kind": "sprzedam",
+          "price": "5000 zł",
+          "price_value": 5000,
+          "condition": "Używany",
+          "thumbnail": "https://www.netgun.pl/thumbnails/image/171/171586/1797496344_6b239e1840755xo_350x350.jpg",
+          "category": "pistolety"
+        },
+        {
+          "id": "167389",
+          "title": "Ruger Mark IV Target 5,5” (stainless)",
+          "url": "https://www.netgun.pl/pistolety/sprzedam/167389-ruger-mark-iv-target-55-stainless",
+          "kind": "sprzedam",
+          "price": "5000 zł",
+          "price_value": 5000,
+          "condition": "Używany",
+          "thumbnail": "https://www.netgun.pl/thumbnails/image/167/167389/1794070031_6aef560fc28bfxo_350x350.jpg",
+          "category": "pistolety"
+        },
+        {
+          "id": "170152",
+          "title": "Glock 30 Gen4 , .45ACP - Jak nowy",
+          "url": "https://www.netgun.pl/pistolety/sprzedam/170152-glock-30-gen4-45acp-jak-nowy",
+          "kind": "sprzedam",
+          "price": "3500 zł",
+          "price_value": 3500,
+          "condition": "Używany",
+          "thumbnail": "https://www.netgun.pl/thumbnails/image/170/170152/1796230662_6b104e0611f1cxo_350x350.jpg",
+          "category": "pistolety"
+        },
+        {
+          "id": "171618",
+          "title": "Sejf S1, min 12 sztuk broni długiej",
+          "url": "https://www.netgun.pl/szafy-sejfy/sprzedam/171618-sejf-s1-min-12-sztuk-broni-dlugiej",
+          "kind": "sprzedam",
+          "price": "1600 zł",
+          "price_value": 1600,
+          "condition": "Używany",
+          "thumbnail": "https://www.netgun.pl/thumbnails/image/171/171618/1797525588_6b24105415dc9xo_350x350.jpg",
+          "category": "szafy-sejfy"
+        },
+        {
+          "id": "171581",
+          "title": "Szafa na broń, sejf S1 Remscheid na 3 sztuki broni długiej",
+          "url": "https://www.netgun.pl/szafy-sejfy/sprzedam/171581-szafa-na-bron-sejf-s1-remscheid-na-3-sztuki-broni-dlugiej",
+          "kind": "sprzedam",
+          "price": "790 zł",
+          "price_value": 790,
+          "condition": "Używany",
+          "thumbnail": "https://www.netgun.pl/thumbnails/image/171/171581/1797457531_6b23067b374d6xo_350x350.jpg",
+          "category": "szafy-sejfy"
         }
       ]
     }
