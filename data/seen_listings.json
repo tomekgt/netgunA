@@ -9576,6 +9576,62 @@
       "171734": {
         "title": "Glock 17  Gen.5",
         "first_seen": "2026-12-19"
+      },
+      "140359": {
+        "title": "MAG 98",
+        "first_seen": "2026-12-20"
+      },
+      "140360": {
+        "title": "Pistolet TT 33 Radom kal. 7,62x25mm",
+        "first_seen": "2026-12-20"
+      },
+      "170021": {
+        "title": "Sprzedam Sig Sauer P365 Xmacro",
+        "first_seen": "2026-12-20"
+      },
+      "171844": {
+        "title": "RIA 1911 9mm",
+        "first_seen": "2026-12-20"
+      },
+      "171843": {
+        "title": "Alien Full Kit",
+        "first_seen": "2026-12-20"
+      },
+      "171832": {
+        "title": "Hw40 Weihrauch",
+        "first_seen": "2026-12-20"
+      },
+      "170404": {
+        "title": "Pistolet CZ P-09 NOCTURNE plus kolimator Vortex Defender",
+        "first_seen": "2026-12-20"
+      },
+      "171825": {
+        "title": "Tanfoglio Gold Match .45 ACP",
+        "first_seen": "2026-12-20"
+      },
+      "171815": {
+        "title": "Walther PPS M2",
+        "first_seen": "2026-12-20"
+      },
+      "171812": {
+        "title": "Ruger LCP MAX + kabura IWB",
+        "first_seen": "2026-12-20"
+      },
+      "171810": {
+        "title": "Sprzedam Glock 45 z kolimatorem Vortex Defender ST",
+        "first_seen": "2026-12-20"
+      },
+      "171811": {
+        "title": "Nowa CZ Shadow2 Carry Cerakote Midnight Bronze",
+        "first_seen": "2026-12-20"
+      },
+      "171806": {
+        "title": "Glock 19 C gen 3",
+        "first_seen": "2026-12-20"
+      },
+      "135346": {
+        "title": "WALTHER PDP COMPACT 4.0'' Steel Frame OR 9x19+ Holosun SCS",
+        "first_seen": "2026-12-20"
       }
     },
     "szafy-sejfy": {
@@ -10138,312 +10194,14 @@
       "171642": {
         "title": "Sejf na broń",
         "first_seen": "2026-12-18"
+      },
+      "171822": {
+        "title": "Sejf na broń klasy s1 szafa s1",
+        "first_seen": "2026-12-20"
       }
     }
   },
   "history": [
-    {
-      "date": "2026-12-04",
-      "items": [
-        {
-          "id": "170343",
-          "title": "CZ 75 LEGEND 9x19",
-          "url": "https://www.netgun.pl/pistolety/sprzedam/170343-cz-75-legend-9x19",
-          "kind": "sprzedam",
-          "price": "6900 zł",
-          "price_value": 6900,
-          "condition": "Nowy",
-          "thumbnail": "https://www.netgun.pl/thumbnails/image/170/170343/1796418014_6b1329de24a75xo_350x350.jpg",
-          "category": "pistolety"
-        },
-        {
-          "id": "170287",
-          "title": "Makarow PM – ZSRR, 1976 rok",
-          "url": "https://www.netgun.pl/pistolety/sprzedam/170287-makarow-pm-zsrr-1976-rok",
-          "kind": "sprzedam",
-          "price": "1950 zł",
-          "price_value": 1950,
-          "condition": "Używany",
-          "thumbnail": "https://www.netgun.pl/thumbnails/image/170/170287/1796329473_6b11d001ebaedxo_350x350.jpg",
-          "category": "pistolety"
-        },
-        {
-          "id": "170286",
-          "title": "Colt Mk IV Series 80 Gold Cup National Match kal. .45 ACP",
-          "url": "https://www.netgun.pl/pistolety/sprzedam/170286-colt-mk-iv-series-80-gold-cup-national-match-kal-45-acp",
-          "kind": "sprzedam",
-          "price": "4100 zł",
-          "price_value": 4100,
-          "condition": "Używany",
-          "thumbnail": "https://www.netgun.pl/thumbnails/image/170/170286/1796329332_6b11cf7428e1dxo_350x350.jpg",
-          "category": "pistolety"
-        },
-        {
-          "id": "170278",
-          "title": "CZ Shadow 2 Optic ready",
-          "url": "https://www.netgun.pl/pistolety/sprzedam/170278-cz-shadow-2-optic-ready",
-          "kind": "sprzedam",
-          "price": "5900 zł",
-          "price_value": 5900,
-          "condition": "Używany",
-          "thumbnail": "https://www.netgun.pl/thumbnails/image/170/170278/1796325251_6b11bf83c09f8xo_350x350.jpg",
-          "category": "pistolety"
-        },
-        {
-          "id": "170387",
-          "title": "Walther PPK Zella-Mehlis",
-          "url": "https://www.netgun.pl/pistolety/sprzedam/170387-walther-ppk-zella-mehlis",
-          "kind": "sprzedam",
-          "price": "4800 zł",
-          "price_value": 4800,
-          "condition": "Używany",
-          "thumbnail": "https://www.netgun.pl/thumbnails/image/170/170387/1796416663_6b1324975f679xo_350x350.jpg",
-          "category": "pistolety"
-        },
-        {
-          "id": "170384",
-          "title": "Walther PPK 7.65mm",
-          "url": "https://www.netgun.pl/pistolety/sprzedam/170384-walther-ppk-765mm",
-          "kind": "sprzedam",
-          "price": "1600 zł",
-          "price_value": 1600,
-          "condition": "Używany",
-          "thumbnail": "https://www.netgun.pl/thumbnails/image/170/170384/1796415922_6b1321b280d26xo_350x350.jpg",
-          "category": "pistolety"
-        },
-        {
-          "id": "170382",
-          "title": "Zastava M56 - Jugo Szmajser",
-          "url": "https://www.netgun.pl/pistolety/sprzedam/170382-zastava-m56-jugo-szmajser",
-          "kind": "sprzedam",
-          "price": "900 zł",
-          "price_value": 900,
-          "condition": "Używany",
-          "thumbnail": "https://www.netgun.pl/thumbnails/image/170/170382/1796415223_6b131ef7e6f02xo_350x350.jpg",
-          "category": "pistolety"
-        },
-        {
-          "id": "170381",
-          "title": "Zastava M49 / M49/57",
-          "url": "https://www.netgun.pl/pistolety/sprzedam/170381-zastava-m49-m4957",
-          "kind": "sprzedam",
-          "price": "900 zł",
-          "price_value": 900,
-          "condition": "Używany",
-          "thumbnail": "https://www.netgun.pl/thumbnails/image/170/170381/1796415043_6b131e43b8ca0xo_350x350.jpg",
-          "category": "pistolety"
-        },
-        {
-          "id": "170378",
-          "title": "Colt 1911 .45Acp Gold Cup Nationam Match",
-          "url": "https://www.netgun.pl/pistolety/sprzedam/170378-colt-1911-45acp-gold-cup-nationam-match",
-          "kind": "sprzedam",
-          "price": "05078 4500 zł",
-          "price_value": 50784500,
-          "condition": "Używany",
-          "thumbnail": "https://www.netgun.pl/thumbnails/image/170/170378/1796412190_6b13131ecd687xo_350x350.jpg",
-          "category": "pistolety"
-        },
-        {
-          "id": "170377",
-          "title": "Smith&Wesson SW 1911 Performance Center",
-          "url": "https://www.netgun.pl/pistolety/sprzedam/170377-smithwesson-sw-1911-performance-center",
-          "kind": "sprzedam",
-          "price": "7350 zł",
-          "price_value": 7350,
-          "condition": "Używany",
-          "thumbnail": "https://www.netgun.pl/thumbnails/image/170/170377/1796410829_6b130dcdccb09xo_350x350.jpg",
-          "category": "pistolety"
-        },
-        {
-          "id": "170375",
-          "title": "ERMA 85A",
-          "url": "https://www.netgun.pl/pistolety/sprzedam/170375-erma-85a",
-          "kind": "sprzedam",
-          "price": "3400 zł",
-          "price_value": 3400,
-          "condition": "Używany",
-          "thumbnail": "https://www.netgun.pl/thumbnails/image/170/170375/1796409559_6b1308d77de12xo_350x350.jpg",
-          "category": "pistolety"
-        },
-        {
-          "id": "170376",
-          "title": "ERMA 85A",
-          "url": "https://www.netgun.pl/pistolety/sprzedam/170376-erma-85a",
-          "kind": "sprzedam",
-          "price": "3400 zł",
-          "price_value": 3400,
-          "condition": "Używany",
-          "thumbnail": "https://www.netgun.pl/thumbnails/image/170/170376/1796409782_6b1309b668558xo_350x350.jpg",
-          "category": "pistolety"
-        },
-        {
-          "id": "168087",
-          "title": "Pistolet wyczynowy Hamerli 280  S&W32",
-          "url": "https://www.netgun.pl/pistolety/sprzedam/168087-pistolet-wyczynowy-hamerli-280-sw32",
-          "kind": "sprzedam",
-          "price": "3500 zł",
-          "price_value": 3500,
-          "condition": "Używany",
-          "thumbnail": "https://www.netgun.pl/thumbnails/image/168/168087/1794681706_6af8ab6a77975xo_350x350.jpg",
-          "category": "pistolety"
-        },
-        {
-          "id": "170363",
-          "title": "Hammerli280 32s&w plus system wymienny 22lr",
-          "url": "https://www.netgun.pl/pistolety/sprzedam/170363-hammerli280-32sw-plus-system-wymienny-22lr",
-          "kind": "sprzedam",
-          "price": "6800 zł",
-          "price_value": 6800,
-          "condition": "Używany",
-          "thumbnail": "https://www.netgun.pl/thumbnails/image/170/170363/1796404082_6b12f3724b4b7xo_350x350.jpg",
-          "category": "pistolety"
-        },
-        {
-          "id": "168396",
-          "title": "Kupię Walthera P99 AS",
-          "url": "https://www.netgun.pl/pistolety/kupie/168396-kupie-walthera-p99-as",
-          "kind": "kupie",
-          "price": "1999 zł",
-          "price_value": 1999,
-          "condition": "Używany",
-          "thumbnail": "https://www.netgun.pl/thumbnails/image/168/168396/1794904355_6afc112317963xo_350x350.jpg",
-          "category": "pistolety"
-        },
-        {
-          "id": "145787",
-          "title": "Beretta Px4 Storm G",
-          "url": "https://www.netgun.pl/pistolety/sprzedam/145787-beretta-px4-storm-g",
-          "kind": "sprzedam",
-          "price": "2400 zł",
-          "price_value": 2400,
-          "condition": "Używany",
-          "thumbnail": "https://www.netgun.pl/thumbnails/image/145/145787/1772828747_69ab384b41a33xo_350x350.jpg",
-          "category": "pistolety"
-        },
-        {
-          "id": "161213",
-          "title": "Smith & Wesson 4563TSW Tactical, kal. 45.",
-          "url": "https://www.netgun.pl/pistolety/sprzedam/161213-smith-wesson-4563tsw-tactical-kal-45",
-          "kind": "sprzedam",
-          "price": "4000 zł",
-          "price_value": 4000,
-          "condition": "Używany",
-          "thumbnail": "https://www.netgun.pl/thumbnails/image/161/161213/1788635936_6a9c6b209204bxo_350x350.jpg",
-          "category": "pistolety"
-        },
-        {
-          "id": "170353",
-          "title": "Colt 1911 A1",
-          "url": "https://www.netgun.pl/pistolety/sprzedam/170353-colt-1911-a1",
-          "kind": "sprzedam",
-          "price": "12000 zł",
-          "price_value": 12000,
-          "condition": "Używany",
-          "thumbnail": "https://www.netgun.pl/thumbnails/image/170/170353/1796397628_6b12da3cca9edxo_350x350.jpg",
-          "category": "pistolety"
-        },
-        {
-          "id": "159672",
-          "title": "Sig Sauer XMACRO + Romeo Zero",
-          "url": "https://www.netgun.pl/pistolety/sprzedam/159672-sig-sauer-xmacro-romeo-zero",
-          "kind": "sprzedam",
-          "price": "6500 zł",
-          "price_value": 6500,
-          "condition": "Używany",
-          "thumbnail": "https://www.netgun.pl/thumbnails/image/159/159672/1787060263_6a84602781230xo_350x350.jpg",
-          "category": "pistolety"
-        },
-        {
-          "id": "158994",
-          "title": "COLT Double Eagle MK 2 Series 90 kaliber 45ACP dowozimy broń",
-          "url": "https://www.netgun.pl/pistolety/sprzedam/158994-colt-double-eagle-mk-2-series-90-kaliber-45acp-dowozimy-bron",
-          "kind": "sprzedam",
-          "price": "5500 zł",
-          "price_value": 5500,
-          "condition": "Używany",
-          "thumbnail": "https://www.netgun.pl/thumbnails/image/158/158994/1786399570_6a7a4b5284f76xo_350x350.jpg",
-          "category": "pistolety"
-        },
-        {
-          "id": "170331",
-          "title": "Glock 19 Gen3 kolimator docter",
-          "url": "https://www.netgun.pl/pistolety/sprzedam/170331-glock-19-gen3-kolimator-docter",
-          "kind": "sprzedam",
-          "price": "4500 zł",
-          "price_value": 4500,
-          "condition": "Używany",
-          "thumbnail": "https://www.netgun.pl/thumbnails/image/170/170331/1796386735_6b12afaf178b5xo_350x350.jpg",
-          "category": "pistolety"
-        },
-        {
-          "id": "170333",
-          "title": "Norinco 1911A1 HICAP 45ACP (NP44)",
-          "url": "https://www.netgun.pl/pistolety/sprzedam/170333-norinco-1911a1-hicap-45acp-np44",
-          "kind": "sprzedam",
-          "price": "2500 zł",
-          "price_value": 2500,
-          "condition": "Używany",
-          "thumbnail": "https://www.netgun.pl/thumbnails/image/170/170333/1796389089_6b12b8e1bfba7xo_350x350.jpg",
-          "category": "pistolety"
-        },
-        {
-          "id": "170335",
-          "title": "PPSz 7,62×25",
-          "url": "https://www.netgun.pl/pistolety/sprzedam/170335-ppsz-76225",
-          "kind": "sprzedam",
-          "price": "2500 zł",
-          "price_value": 2500,
-          "condition": "Używany",
-          "thumbnail": "https://www.netgun.pl/thumbnails/image/170/170335/1796389395_6b12ba136bf9dxo_350x350.jpg",
-          "category": "pistolety"
-        },
-        {
-          "id": "170325",
-          "title": "Kabura skórzana",
-          "url": "https://www.netgun.pl/pistolety/sprzedam/170325-kabura-skorzana",
-          "kind": "sprzedam",
-          "price": "160 zł",
-          "price_value": 160,
-          "condition": "Używany",
-          "thumbnail": "https://www.netgun.pl/thumbnails/image/170/170325/1796382016_6b129d4005322xo_350x350.jpg",
-          "category": "pistolety"
-        },
-        {
-          "id": "170326",
-          "title": "Spriengfield Echelon",
-          "url": "https://www.netgun.pl/pistolety/sprzedam/170326-spriengfield-echelon",
-          "kind": "sprzedam",
-          "price": "2700 zł",
-          "price_value": 2700,
-          "condition": "Używany",
-          "thumbnail": "https://www.netgun.pl/thumbnails/image/170/170326/1796383476_6b12a2f452d71xo_350x350.jpg",
-          "category": "pistolety"
-        },
-        {
-          "id": "170328",
-          "title": "Cz Target 5”",
-          "url": "https://www.netgun.pl/pistolety/sprzedam/170328-cz-target-5",
-          "kind": "sprzedam",
-          "price": "6800 zł",
-          "price_value": 6800,
-          "condition": "Używany",
-          "thumbnail": "https://www.netgun.pl/thumbnails/image/170/170328/1796383851_6b12a46b75f28xo_350x350.jpg",
-          "category": "pistolety"
-        },
-        {
-          "id": "170386",
-          "title": "Szafa S1 Solognac 4 sztuki",
-          "url": "https://www.netgun.pl/szafy-sejfy/sprzedam/170386-szafa-s1-solognac-4-sztuki",
-          "kind": "sprzedam",
-          "price": "800 zł",
-          "price_value": 800,
-          "condition": "Używany",
-          "thumbnail": "https://www.netgun.pl/thumbnails/image/170/170386/1796416338_6b1323525284fxo_350x350.jpg",
-          "category": "szafy-sejfy"
-        }
-      ]
-    },
     {
       "date": "2026-12-05",
       "items": [
@@ -13256,6 +13014,176 @@
           "condition": "Używany",
           "thumbnail": "https://www.netgun.pl/thumbnails/image/171/171734/1797666974_6b26389e07d5cxo_350x350.jpg",
           "category": "pistolety"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-20",
+      "items": [
+        {
+          "id": "140359",
+          "title": "MAG 98",
+          "url": "https://www.netgun.pl/pistolety/sprzedam/140359-mag-98",
+          "kind": "sprzedam",
+          "price": "4500 zł",
+          "price_value": 4500,
+          "condition": "Używany",
+          "thumbnail": "https://www.netgun.pl/thumbnails/image/140/140359/1766758291_694e97935b8ebxo_350x350.jpg",
+          "category": "pistolety"
+        },
+        {
+          "id": "140360",
+          "title": "Pistolet TT 33 Radom kal. 7,62x25mm",
+          "url": "https://www.netgun.pl/pistolety/sprzedam/140360-pistolet-tt-33-radom-kal-762x25mm",
+          "kind": "sprzedam",
+          "price": "2300 zł",
+          "price_value": 2300,
+          "condition": "Używany",
+          "thumbnail": "https://www.netgun.pl/thumbnails/image/140/140360/1766759280_694e9b7033fdfxo_350x350.jpg",
+          "category": "pistolety"
+        },
+        {
+          "id": "170021",
+          "title": "Sprzedam Sig Sauer P365 Xmacro",
+          "url": "https://www.netgun.pl/pistolety/sprzedam/170021-sprzedam-sig-sauer-p365-xmacro",
+          "kind": "sprzedam",
+          "price": "5000 zł",
+          "price_value": 5000,
+          "condition": "Używany",
+          "thumbnail": "https://www.netgun.pl/thumbnails/image/170/170021/1796122053_6b0ea5c5deac4xo_350x350.jpg",
+          "category": "pistolety"
+        },
+        {
+          "id": "171844",
+          "title": "RIA 1911 9mm",
+          "url": "https://www.netgun.pl/pistolety/sprzedam/171844-ria-1911-9mm",
+          "kind": "sprzedam",
+          "price": "1800 zł",
+          "price_value": 1800,
+          "condition": "Używany",
+          "thumbnail": "https://www.netgun.pl/thumbnails/image/171/171844/1797781262_6b27f70e274c9xo_350x350.jpg",
+          "category": "pistolety"
+        },
+        {
+          "id": "171843",
+          "title": "Alien Full Kit",
+          "url": "https://www.netgun.pl/pistolety/kupie/171843-alien-full-kit",
+          "kind": "kupie",
+          "price": "18000 zł",
+          "price_value": 18000,
+          "condition": "Używany",
+          "thumbnail": "https://www.netgun.pl/images/announcement_thumb.png",
+          "category": "pistolety"
+        },
+        {
+          "id": "171832",
+          "title": "Hw40 Weihrauch",
+          "url": "https://www.netgun.pl/pistolety/sprzedam/171832-hw40-weihrauch",
+          "kind": "sprzedam",
+          "price": "750 zł",
+          "price_value": 750,
+          "condition": "Używany",
+          "thumbnail": "https://www.netgun.pl/thumbnails/image/171/171832/1797775486_6b27e07e28f7fxo_350x350.jpg",
+          "category": "pistolety"
+        },
+        {
+          "id": "170404",
+          "title": "Pistolet CZ P-09 NOCTURNE plus kolimator Vortex Defender",
+          "url": "https://www.netgun.pl/pistolety/sprzedam/170404-pistolet-cz-p-09-nocturne-plus-kolimator-vortex-defender",
+          "kind": "sprzedam",
+          "price": "3400 zł",
+          "price_value": 3400,
+          "condition": "Używany",
+          "thumbnail": "https://www.netgun.pl/thumbnails/image/170/170404/1796454829_6b13b9ada811dxo_350x350.jpg",
+          "category": "pistolety"
+        },
+        {
+          "id": "171825",
+          "title": "Tanfoglio Gold Match .45 ACP",
+          "url": "https://www.netgun.pl/pistolety/sprzedam/171825-tanfoglio-gold-match-45-acp",
+          "kind": "sprzedam",
+          "price": "4000 zł",
+          "price_value": 4000,
+          "condition": "Używany",
+          "thumbnail": "https://www.netgun.pl/thumbnails/image/171/171825/1797771544_6b27d1183c6bexo_350x350.jpg",
+          "category": "pistolety"
+        },
+        {
+          "id": "171815",
+          "title": "Walther PPS M2",
+          "url": "https://www.netgun.pl/pistolety/sprzedam/171815-walther-pps-m2",
+          "kind": "sprzedam",
+          "price": "2400 zł",
+          "price_value": 2400,
+          "condition": "Używany",
+          "thumbnail": "https://www.netgun.pl/thumbnails/image/171/171815/1797764999_6b27b7878f21exo_350x350.jpg",
+          "category": "pistolety"
+        },
+        {
+          "id": "171812",
+          "title": "Ruger LCP MAX + kabura IWB",
+          "url": "https://www.netgun.pl/pistolety/sprzedam/171812-ruger-lcp-max-kabura-iwb",
+          "kind": "sprzedam",
+          "price": "2000 zł",
+          "price_value": 2000,
+          "condition": "Używany",
+          "thumbnail": "https://www.netgun.pl/thumbnails/image/171/171812/1797764371_6b27b513536b0xo_350x350.jpg",
+          "category": "pistolety"
+        },
+        {
+          "id": "171810",
+          "title": "Sprzedam Glock 45 z kolimatorem Vortex Defender ST",
+          "url": "https://www.netgun.pl/pistolety/sprzedam/171810-sprzedam-glock-45-z-kolimatorem-vortex-defender-st",
+          "kind": "sprzedam",
+          "price": "4300 zł",
+          "price_value": 4300,
+          "condition": "Używany",
+          "thumbnail": "https://www.netgun.pl/thumbnails/image/171/171810/1797763082_6b27b00a39078xo_350x350.jpg",
+          "category": "pistolety"
+        },
+        {
+          "id": "171811",
+          "title": "Nowa CZ Shadow2 Carry Cerakote Midnight Bronze",
+          "url": "https://www.netgun.pl/pistolety/sprzedam/171811-nowa-cz-shadow2-carry-cerakote-midnight-bronze",
+          "kind": "sprzedam",
+          "price": "8000 zł",
+          "price_value": 8000,
+          "condition": "Używany",
+          "thumbnail": "https://www.netgun.pl/thumbnails/image/171/171811/1797763326_6b27b0feb6933xo_350x350.jpg",
+          "category": "pistolety"
+        },
+        {
+          "id": "171806",
+          "title": "Glock 19 C gen 3",
+          "url": "https://www.netgun.pl/pistolety/sprzedam/171806-glock-19-c-gen-3",
+          "kind": "sprzedam",
+          "price": "3700 zł",
+          "price_value": 3700,
+          "condition": "Używany",
+          "thumbnail": "https://www.netgun.pl/thumbnails/image/171/171806/1797757948_6b279bfce7811xo_350x350.jpg",
+          "category": "pistolety"
+        },
+        {
+          "id": "135346",
+          "title": "WALTHER PDP COMPACT 4.0'' Steel Frame OR 9x19+ Holosun SCS",
+          "url": "https://www.netgun.pl/pistolety/sprzedam/135346-walther-pdp-compact-40-steel-frame-or-9x19-holosun-scs",
+          "kind": "sprzedam",
+          "price": "4999 zł",
+          "price_value": 4999,
+          "condition": "Używany",
+          "thumbnail": "https://www.netgun.pl/thumbnails/image/135/135346/1760719805_68f273bde072bxo_350x350.jpg",
+          "category": "pistolety"
+        },
+        {
+          "id": "171822",
+          "title": "Sejf na broń klasy s1 szafa s1",
+          "url": "https://www.netgun.pl/szafy-sejfy/sprzedam/171822-sejf-na-bron-klasy-s1-szafa-s1",
+          "kind": "sprzedam",
+          "price": "1450 zł",
+          "price_value": 1450,
+          "condition": "Używany",
+          "thumbnail": "https://www.netgun.pl/thumbnails/image/171/171822/Szafas1xo_350x350.jpg",
+          "category": "szafy-sejfy"
         }
       ]
     }
